@@ -1,0 +1,22 @@
+{
+  "name": "piral-cloud-sample-plugin",
+  "version": "1.0.0",
+  "description": "A more sophisticated example for a plugin that requires a build step.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=20.0"
+  },
+  "keywords": [],
+  "author": "smapiot",
+  "license": "MIT",
+  "dependencies": {
+    "@open-policy-agent/opa-wasm": "^1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "esbuild": "^0.28",
+    "typescript": "^5"
+  }
+}

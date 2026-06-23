@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "removeComments": false,
+    "noLib": false,
+    "target": "es6",
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "lib": ["es2018"],
+    "moduleResolution": "Bundler",
+    "module": "esnext"
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
